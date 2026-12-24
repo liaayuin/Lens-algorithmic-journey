@@ -36,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0242-valid-anagram/) | Easy |
+| [0383-ransom-note](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0383-ransom-note/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -45,4 +46,9 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0242-valid-anagram/) | Easy |
+| [0383-ransom-note](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0383-ransom-note/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0383-ransom-note](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0383-ransom-note/) | Easy |
 <!---LeetCode Topics End-->
