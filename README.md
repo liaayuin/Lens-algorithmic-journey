@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0217-contains-duplicate/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -32,6 +33,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0217-contains-duplicate/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
