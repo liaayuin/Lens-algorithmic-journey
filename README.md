@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0001-two-sum/) | Easy |
 | [0027-remove-element](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0027-remove-element/) | Easy |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0217-contains-duplicate](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0217-contains-duplicate/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
@@ -82,4 +83,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 <!---LeetCode Topics End-->
