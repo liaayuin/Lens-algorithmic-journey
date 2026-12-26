@@ -64,6 +64,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0242-valid-anagram/) | Easy |
+| [0344-reverse-string](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0344-reverse-string/) | Easy |
 | [0383-ransom-note](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 ## Counting
@@ -81,6 +82,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0027-remove-element](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0027-remove-element/) | Easy |
+| [0344-reverse-string](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0344-reverse-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 ## Binary Search
