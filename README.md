@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0001-two-sum/) | Easy |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0027-remove-element/) | Easy |
 | [0053-maximum-subarray](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -83,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0027-remove-element/) | Easy |
 | [0125-valid-palindrome](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
