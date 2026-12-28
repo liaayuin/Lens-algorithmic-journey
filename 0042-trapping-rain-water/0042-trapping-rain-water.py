@@ -1,5 +1,6 @@
 class Solution:
     def trap(self, height: list[int]) -> int:
+        # needs explanation
         left = 0
         right = len(height) - 1
         leftMax = 0
