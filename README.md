@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0027-remove-element/) | Easy |
+| [0042-trapping-rain-water](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0053-maximum-subarray/) | Medium |
 | [0088-merge-sorted-array](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -96,6 +97,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0027-remove-element/) | Easy |
+| [0042-trapping-rain-water](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0042-trapping-rain-water/) | Hard |
 | [0088-merge-sorted-array](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -113,6 +115,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 ## Divide and Conquer
@@ -136,4 +139,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0011-container-with-most-water/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0042-trapping-rain-water/) | Hard |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0042-trapping-rain-water/) | Hard |
 <!---LeetCode Topics End-->
