@@ -1,9 +1,7 @@
 class Solution:
     def threeSum(self, nums: list[int]) -> list[list[int]]:
-
         sort = sorted(nums)
         result = []
-
         for i in range(len(sort) - 2):
             if i > 0 and sort[i] == sort[i - 1]:
                 continue
