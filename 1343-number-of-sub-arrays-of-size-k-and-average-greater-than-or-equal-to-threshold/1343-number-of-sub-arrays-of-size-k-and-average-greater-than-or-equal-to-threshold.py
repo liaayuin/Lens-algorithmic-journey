@@ -5,11 +5,14 @@ class Solution:
 
         if temp/k >= threshold:
             count += 1
+
         for i in range(k, len(arr)):
             temp -= arr[i - k]
             temp += arr[i]
+
             if temp/k >= threshold:
                 count += 1
+                
         return count
 
         
