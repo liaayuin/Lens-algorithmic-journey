@@ -48,6 +48,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/1512-number-of-good-pairs/) | Easy |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -80,6 +81,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0344-reverse-string](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0344-reverse-string/) | Easy |
 | [0383-ransom-note](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -152,4 +154,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/0643-maximum-average-subarray-i/) | Easy |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/liaayuin/Lens-algorithmic-journey/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 <!---LeetCode Topics End-->
