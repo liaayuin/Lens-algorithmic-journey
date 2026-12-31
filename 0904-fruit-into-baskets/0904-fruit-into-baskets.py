@@ -13,7 +13,6 @@ class Solution:
                     del counts[leftFruit]
                 left += 1
             maxLength = max(maxLength, right - left + 1)
- 
         return maxLength
 
         
