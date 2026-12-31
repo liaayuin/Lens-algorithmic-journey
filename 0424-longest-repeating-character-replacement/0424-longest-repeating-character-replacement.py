@@ -7,9 +7,7 @@ class Solution:
 
         for right in range(len(s)):
             char = s[right]
-
             counts[char] = counts.get(char, 0) + 1
-
             maxFreq = max(maxFreq, counts[char])
 
             while (right - left + 1) - maxFreq > k:
